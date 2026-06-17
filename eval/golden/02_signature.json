@@ -1,0 +1,7 @@
+{
+  "text": "Thanks, talk soon.\n--\nJames O'Connor\nSenior Platform Engineer, Brightwave Systems\njames@brightwave.io | 0161 496 0123",
+  "expected": {
+    "email": "james@brightwave.io",
+    "phone": "0161 496 0123"
+  }
+}

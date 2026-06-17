@@ -1,0 +1,11 @@
+{
+  "text": "New lead from website form\nName: Sarah Whitfield\nCompany: Northwind Analytics Ltd\nRole: Head of Data\nEmail: sarah.whitfield@northwind-analytics.co.uk\nPhone: +44 20 7946 0321\nMessage: We're interested in a quote for your extraction API.",
+  "expected": {
+    "full_name": "Sarah Whitfield",
+    "company": "Northwind Analytics Ltd",
+    "role": "Head of Data",
+    "email": "sarah.whitfield@northwind-analytics.co.uk",
+    "phone": "+44 20 7946 0321",
+    "intent": "purchase"
+  }
+}

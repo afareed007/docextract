@@ -1,0 +1,6 @@
+{
+  "text": "hey - easiest is email, reach me at dana@acme.test and we can sort it out",
+  "expected": {
+    "email": "dana@acme.test"
+  }
+}

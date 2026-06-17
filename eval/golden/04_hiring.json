@@ -1,0 +1,10 @@
+{
+  "text": "Contact: Priya Nair\nOrganisation: Lumen Robotics\nTitle: Engineering Manager\npriya.nair@lumenrobotics.com\nWe are hiring senior engineers and would like to discuss working together.",
+  "expected": {
+    "full_name": "Priya Nair",
+    "company": "Lumen Robotics",
+    "role": "Engineering Manager",
+    "email": "priya.nair@lumenrobotics.com",
+    "intent": "hiring"
+  }
+}

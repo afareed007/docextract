@@ -1,0 +1,9 @@
+{
+  "text": "Spoke with Tom Hardy from Meridian Freight earlier — he wants to see a demo of the API. Reach him on tom.hardy@meridianfreight.test.",
+  "expected": {
+    "full_name": "Tom Hardy",
+    "company": "Meridian Freight",
+    "intent": "purchase",
+    "email": "tom.hardy@meridianfreight.test"
+  }
+}
